@@ -24,7 +24,7 @@ A renderização no servidor traz vários benefícios, incluindo tempos de carre
 Conheça as vantagens do SSR
 Ao usar SSR corretamente você perceberá inúmeras benefícios para o aumento do  desempenho e dos índices SEO e consequentemente com a satisfação dos usuários, veja a seguir as principais: 
 
-Melhor performance e SEO
+## Melhor performance e SEO
 ![](https://mercadoonlinedigital.com/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/06/claro-o-que-voce-e.jpg.webp)
 
 Uma das maiores vantagens do SSR é a melhoria significativa na performance e SEO. Como o HTML é gerado no servidor e enviado para o cliente, o tempo de carregamento inicial da página é reduzido. Além disso, motores de busca como o Google podem indexar o conteúdo da página mais eficientemente, resultando em melhor classificação nos resultados de busca.
