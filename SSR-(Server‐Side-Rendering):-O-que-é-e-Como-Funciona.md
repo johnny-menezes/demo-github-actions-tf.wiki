@@ -8,6 +8,8 @@ No desenvolvimento web moderno, a forma como as páginas são renderizadas pode 
 ### Diferenças entre SSR e CSR (Client-Side Rendering)
 A principal diferença entre [SSR e CSR](https://medium.com/techbloghotmart/o-que-%C3%A9-server-side-rendering-e-como-usar-na-pr%C3%A1tica-a840d76a6dca) está no local onde a renderização ocorre. No CSR, o navegador do cliente é responsável por carregar e processar o JavaScript para construir a página. Isso pode levar  um tempo inicial de carregamento mais longo, pois o navegador precisa baixar, interpretar e executar o JavaScript antes de exibir qualquer conteúdo.
 
+
+
 Já no SSR, o servidor gera o HTML completo e envia para o cliente, permitindo que o navegador exiba o conteúdo imediatamente. Isso resulta em um tempo de carregamento inicial mais rápido e uma melhor experiência para o usuário, especialmente em conexões mais lentas.
 
 Saiba como funciona o SSR
@@ -24,3 +26,27 @@ Ao usar SSR corretamente você perceberá inúmeras benefícios para o aumento d
 
 Melhor performance e SEO
 ![](https://mercadoonlinedigital.com/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2024/06/claro-o-que-voce-e.jpg.webp)
+
+Uma das maiores vantagens do SSR é a melhoria significativa na performance e SEO. Como o HTML é gerado no servidor e enviado para o cliente, o tempo de carregamento inicial da página é reduzido. Além disso, motores de busca como o Google podem indexar o conteúdo da página mais eficientemente, resultando em melhor classificação nos resultados de busca.
+
+Experiência do usuário aprimorada
+SSR proporciona uma experiência do usuário mais rápida e responsiva. Os usuários podem ver o conteúdo da página mais rapidamente, mesmo antes que o JavaScript seja carregado e executado. Isso é especialmente útil para usuários com conexões lentas ou dispositivos de menor desempenho.
+
+Compatibilidade com motores de busca
+Com SSR, os motores de busca podem rastrear e indexar o conteúdo do site de forma mais eficaz, pois o HTML completo é enviado diretamente ao navegador. Isso melhora a visibilidade do site nos resultados de busca, aumentando o tráfego orgânico.
+
+## SSR em diferentes frameworks e tecnologias
+Vários frameworks modernos suportam SSR, permitindo aos desenvolvedores escolher a melhor tecnologia para suas necessidades.
+
+###SSR com React
+React é uma biblioteca JavaScript popular para construir interfaces de usuário. O [Next.js](https://medium.com/reactbrasil/conhecendo-next-js-e-seu-poderoso-server-side-rendering-ssr-d2af20bc6b04) é um framework baseado em React que facilita a implementação de SSR. Com Next.js, os desenvolvedores podem criar páginas renderizadas no servidor com roteamento dinâmico e estático, melhorando a performance e SEO das aplicações React.
+
+###SSR com Angular
+Angular é um framework de desenvolvimento front-end robusto. O Angular Universal é uma solução para adicionar SSR a aplicações Angular. Ele permite que as aplicações Angular sejam renderizadas no servidor, melhorando o tempo de carregamento inicial e a indexação pelos motores de busca.
+
+### SSR com Vue.js
+Vue.js é um framework JavaScript progressivo para construir interfaces de usuário. O [Nuxt.js](https://br.vuejs.org/v2/guide/ssr.html) é um framework baseado em Vue.js que simplifica a implementação de SSR. Com Nuxt.js, os desenvolvedores podem criar aplicações Vue.js renderizadas no servidor de maneira eficiente, aproveitando as vantagens de performance e SEO.
+
+### SSR em frameworks back-end
+relé ssr
+Além dos frameworks front-end, SSR também pode ser implementado em frameworks back-end como Express.js (Node.js), Django (Python) e Ruby on Rails. Esses frameworks permitem a geração de HTML no servidor antes de enviar para o cliente, melhorando a performance e a experiência do usuário.
