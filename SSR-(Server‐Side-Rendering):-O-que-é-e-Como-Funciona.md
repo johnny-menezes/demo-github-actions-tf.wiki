@@ -8,8 +8,6 @@ No desenvolvimento web moderno, a forma como as páginas são renderizadas pode 
 ### Diferenças entre SSR e CSR (Client-Side Rendering)
 A principal diferença entre [SSR e CSR](https://medium.com/techbloghotmart/o-que-%C3%A9-server-side-rendering-e-como-usar-na-pr%C3%A1tica-a840d76a6dca) está no local onde a renderização ocorre. No CSR, o navegador do cliente é responsável por carregar e processar o JavaScript para construir a página. Isso pode levar  um tempo inicial de carregamento mais longo, pois o navegador precisa baixar, interpretar e executar o JavaScript antes de exibir qualquer conteúdo.
 
-
-
 Já no SSR, o servidor gera o HTML completo e envia para o cliente, permitindo que o navegador exiba o conteúdo imediatamente. Isso resulta em um tempo de carregamento inicial mais rápido e uma melhor experiência para o usuário, especialmente em conexões mais lentas.
 
 Saiba como funciona o SSR
@@ -50,3 +48,6 @@ Vue.js é um framework JavaScript progressivo para construir interfaces de usuá
 ### SSR em frameworks back-end
 relé ssr
 Além dos frameworks front-end, SSR também pode ser implementado em frameworks back-end como Express.js (Node.js), Django (Python) e Ruby on Rails. Esses frameworks permitem a geração de HTML no servidor antes de enviar para o cliente, melhorando a performance e a experiência do usuário.
+
+## Conclusão
+O SSR é uma técnica poderosa para melhorar a performance e SEO de aplicações web. Renderizando páginas no servidor antes de enviá-las ao cliente, o SSR proporciona tempos de carregamento mais rápidos e uma experiência de usuário aprimorada. Com suporte em diversos frameworks de front-end e back-end, implementar SSR pode ser uma excelente escolha para desenvolvedores que buscam otimizar suas aplicações web.
